@@ -2,7 +2,7 @@
 https://www.figma.com/community/file/1705100392756711888/weather-app-mockup
 Минималистичный сайт погоды: введите город и получите текущую погоду и прогноз на 5 дней.
 Проект написан на чистых HTML, CSS и JavaScript — без фреймворков, сборщиков и API-ключей.
-
+https://docs.google.com/presentation/d/1tKEianSdX13xm7DREKIsjlt7FBqpx_preXSOPPN1_0o/edit?pli=1&slide=id.p1#slide=id.p1
 ## Возможности
 
 - Поиск города по названию (на русском или английском)
