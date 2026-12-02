@@ -18,12 +18,18 @@
       <button type="submit">Найти</button>
     </form>
 
+    <!-- Избранные города (кнопки создаёт JS) -->
+    <div id="favorites" class="favorites"></div>
+
     <!-- Сообщения: загрузка и ошибки -->
     <p id="status" class="status" role="status"></p>
 
     <!-- Погода (показывается после ответа API) -->
     <section id="weather" hidden>
-      <p id="city" class="city"></p>
+      <div class="city-row">
+        <p id="city" class="city"></p>
+        <label class="fav"><input type="checkbox" id="fav-toggle"> В избранное</label>
+      </div>
 
       <div class="now">
         <div>
@@ -39,7 +45,16 @@
         <div><dt>Ветер</dt><dd id="wind"></dd></div>
       </dl>
 
+      <!-- Подсказка: что надеть и брать ли зонт -->
+      <p id="advice" class="advice"></p>
+
       <ul id="forecast" class="forecast" aria-label="Прогноз на 5 дней"></ul>
+
+      <!-- Соседние города (показывается после загрузки) -->
+      <div id="nearby" hidden>
+        <h2>Соседние города (разница с выбранным)</h2>
+        <ul id="nearby-list" class="forecast"></ul>
+      </div>
     </section>
 
     <footer>
