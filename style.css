@@ -116,6 +116,40 @@ body {
 .range { text-align: right; color: var(--muted); }
 .range b { margin-right: 8px; font-weight: 500; color: var(--text); }
 
+/* ===== Избранное ===== */
+.favorites { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.favorites:empty { display: none; }
+.favorites button {
+  padding: 6px 14px;
+  font: inherit;
+  font-size: 14px;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.city-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.fav { display: flex; align-items: center; gap: 6px; font-size: 14px; color: var(--muted); cursor: pointer; }
+.fav input { width: 18px; height: 18px; accent-color: var(--accent); }
+
+/* ===== Подсказка: что надеть и брать ли зонт ===== */
+.advice {
+  margin-top: 16px;
+  padding: 14px 16px;
+  font-size: 15px;
+  line-height: 1.5;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+/* ===== Соседние города (стиль списка берём у .forecast) ===== */
+#nearby { margin-top: 24px; }
+#nearby h2 { margin-bottom: 4px; font-size: 14px; font-weight: 500; color: var(--muted); }
+.day small { display: block; font-size: 13px; color: var(--muted); }
+
 /* ===== Футер ===== */
 footer { margin-top: 32px; font-size: 12px; text-align: center; }
 footer a { color: var(--muted); }
