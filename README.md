@@ -1,8 +1,8 @@
 # Weather App — приложение погоды на Open-Meteo API
-https://www.figma.com/community/file/1705100392756711888/weather-app-mockup
+https://www.figma.com/design/2ZZUDpI9Ob20RNlDOTkFPi/Weather-App-%E2%80%94-Mockup?node-id=0-1&t=FQD1GK453JD0rnzG-1
 Минималистичный сайт погоды: введите город и получите текущую погоду и прогноз на 5 дней.
 Проект написан на чистых HTML, CSS и JavaScript — без фреймворков, сборщиков и API-ключей.
-https://docs.google.com/presentation/d/1tKEianSdX13xm7DREKIsjlt7FBqpx_preXSOPPN1_0o/edit?pli=1&slide=id.p1#slide=id.p1
+https://docs.google.com/presentation/d/1GdDGFrqMi5n7BG8k0CImd_8sCXlgMqq8xmf7b3bCd3M/edit?usp=drive_link
 ## Возможности
 
 - Поиск города по названию (на русском или английском)
