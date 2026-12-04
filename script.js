@@ -138,11 +138,15 @@ function advice(feels, code, rainChance) {
   else if (feels < 25) clothes = "Тепло: футболка и лёгкая одежда";
   else clothes = "Жарко: лёгкая одежда и головной убор";
 
-  // дождь по коду погоды: морось и дождь (51–67), ливень (80–82), гроза (95+)
+// дождь по коду погоды: морось и дождь (51–67), ливень (80–82), гроза (95+)
   const rainy = (code >= 51 && code <= 67) || (code >= 80 && code <= 82) || code >= 95;
+  // снег по коду погоды: снег (71–77), снегопад (85–86)
+  const snowy = (code >= 71 && code <= 77) || (code >= 85 && code <= 86);
+
   let umbrella = "Зонт не нужен";
   if (rainy) umbrella = "Возьмите зонт";
-  else if (rainChance >= 50) umbrella = "Возможен дождь — зонт не помешает";
+  else if (snowy) umbrella = "Идёт снег — возьмите зонт";
+  else if (rainChance >= 50) umbrella = "Возможны осадки — зонт не помешает";
 
   return `${clothes}. ${umbrella}.`;
 }
