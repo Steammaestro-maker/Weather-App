@@ -2,7 +2,7 @@
 // Open-Meteo — бесплатный API погоды: без регистрации и ключа
 const GEO_URL = "https://geocoding-api.open-meteo.com/v1/search"; // город → координаты
 const WEATHER_URL = "https://api.open-meteo.com/v1/forecast";     // координаты → погода
-const DEFAULT_CITY = "London"; // город при открытии сайта (можно поменять на свой)
+const DEFAULT_CITY = "Bishkek"; // город при открытии сайта (можно поменять на свой)
 
 // ===== 2. Элементы страницы =====
 const form = document.getElementById("search-form");
